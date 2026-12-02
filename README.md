@@ -4,7 +4,7 @@
 
 Sono un tecnico informatico in Ticino. Con [UP! informatica](https://www.up-informatica.ch/) mi occupo di assistenza Windows e macOS, reti e Microsoft 365. Su GitHub pubblico strumenti e progetti web, dai componenti React ai PDF di pagamento.
 
-[CV](https://github.com/stedbrown/Stefano-Vananti-CV) · [UP! informatica](https://www.up-informatica.ch/) · [Tutti i repository pubblici](https://github.com/stedbrown?tab=repositories&type=public)
+[UP! informatica](https://www.up-informatica.ch/) · [Tutti i repository pubblici](https://github.com/stedbrown?tab=repositories&type=public)
 
 ## Progetti in evidenza
 
