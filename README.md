@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/stedbrown/stedbrown/main/assets/profile-header.png">
+  <img alt="" src="https://raw.githubusercontent.com/stedbrown/stedbrown/main/assets/profile-header.gif" width="820" height="150">
+</picture>
+
 # Stefano Vananti
 
 **IT Support & Systems · Biasca, Ticino**
