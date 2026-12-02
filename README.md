@@ -1,27 +1,37 @@
-![STEDBROWN · Web · Software · AI](assets/orbital-hero.svg)
-
 # Stefano Vananti
 
-Sono un tecnico informatico in Ticino. Con [UP! informatica](https://www.up-informatica.ch/) mi occupo di assistenza Windows e macOS, reti e Microsoft 365. Su GitHub pubblico strumenti e progetti web, dai componenti React ai PDF di pagamento.
+**IT Support & Systems · Biasca, Ticino**
 
-[UP! informatica](https://www.up-informatica.ch/) · [Tutti i repository pubblici](https://github.com/stedbrown?tab=repositories&type=public)
+Tecnico informatico dal 2012, certificato Apple. Con UP! informatica mi occupo di assistenza a privati, professionisti e PMI: dalla diagnosi di un PC o Mac alla migrazione della posta aziendale e alla configurazione di centralini Teams Phone.
 
-## Progetti in evidenza
+[**Scarica il CV (PDF)**](https://github.com/stedbrown/stedbrown/blob/main/docs/Stefano-Vananti-CV.pdf) · [UP! informatica](https://www.up-informatica.ch/)
 
-### [Alpina UI](https://github.com/stedbrown/alpina-ui)
-Libreria open source di componenti React ispirata alla tipografia svizzera. Include moduli, tabelle e grafici ed è distribuita su npm. Nella demo puoi provare dal vivo la tipografia e i componenti.  
-[Demo e documentazione](https://alpinaui.com/) · [Pacchetto npm](https://www.npmjs.com/package/alpina-ui)
+## Esperienza sul campo
 
-### [Swiss QR Bill Skill](https://github.com/stedbrown/swiss-qr-bill-skill)
-Genera una sezione di pagamento QR svizzera pronta da stampare a partire da un file JSON. Il generatore Node.js controlla IBAN, importo e riferimento prima di produrre il PDF. Si usa da terminale o con Codex e Claude Code.  
-[PDF di esempio](https://github.com/stedbrown/swiss-qr-bill-skill/blob/main/examples/demo.pdf)
+- **Supporto utenti e postazioni:** Windows e macOS, diagnostica hardware e software, backup e ripristino.
+- **Microsoft 365 e posta aziendale:** Exchange Online, licenze, MFA, domini e migrazioni IMAP.
+- **Reti e telefonia:** LAN, Wi-Fi e Teams Phone, con code, orari e instradamento bilingue.
 
-### [UP! informatica](https://github.com/stedbrown/up-informatica)
-Il sito che uso per presentare i miei servizi di assistenza IT in Ticino. Le pagine sono generate come HTML statico e si leggono anche senza JavaScript. Le animazioni rispettano la preferenza di movimento ridotto.  
-[Sito online](https://www.up-informatica.ch/)
+## Progetti selezionati
 
-### [APRO](https://github.com/stedbrown/APRO)
-Protocollo sperimentale per misurare le modifiche a un renderer o a un port con un agente di coding. Il repository include un prompt e una scheda per confrontare le misure prima e dopo una modifica, a parità di carico e impostazioni.
+### [Alpina UI](https://github.com/stedbrown/alpina-ui) · Libreria React
+Componenti open source ispirati alla tipografia svizzera, con moduli, tabelle e grafici. [Prova i componenti](https://alpinaui.com/) o [trova il pacchetto su npm](https://www.npmjs.com/package/alpina-ui).
 
-### [Alley Cat Studio](https://github.com/stedbrown/alley-cat-studio)
-Sito di uno studio creativo che si occupa di web design, e-commerce e software su misura.
+### [Swiss QR Bill Skill](https://github.com/stedbrown/swiss-qr-bill-skill) · Generatore PDF
+Strumento Node.js che controlla IBAN, importo e riferimento prima di generare una sezione di pagamento QR svizzera. Funziona da terminale e con Codex o Claude Code. [Apri il PDF di esempio](https://github.com/stedbrown/swiss-qr-bill-skill/blob/main/examples/demo.pdf).
+
+### [UP! informatica](https://github.com/stedbrown/up-informatica) · Sito professionale
+Sito dei miei servizi informatici in Ticino. Le pagine sono generate in HTML statico e sono consultabili anche senza JavaScript. [Visita il sito](https://www.up-informatica.ch/).
+
+### [APRO](https://github.com/stedbrown/APRO) · Benchmark di rendering
+Protocollo sperimentale per misurare l’effetto di una modifica a un renderer o a un port mantenendo fissi il carico di lavoro e le impostazioni.
+
+Altri lavori: [Alley Cat Studio](https://github.com/stedbrown/alley-cat-studio) · [Tutti i repository](https://github.com/stedbrown?tab=repositories&type=public)
+
+## Formazione e certificazioni
+
+- **Apple Certified Mac Technician (ACMT)** e **Apple Certified iOS Technician (ACiT)** · Apple, 2018
+- **Corso di certificazione ACMT** · Exenia, Mendrisio, 2012
+- **Cuoco AFC** · Cantone Ticino, 2011
+
+Attestati disponibili su richiesta.
