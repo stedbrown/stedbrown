@@ -6,12 +6,6 @@ Tecnico informatico dal 2012, certificato Apple. Con UP! informatica mi occupo d
 
 [**Scarica il CV (PDF)**](https://github.com/stedbrown/stedbrown/blob/main/docs/Stefano-Vananti-CV.pdf) · [UP! informatica](https://www.up-informatica.ch/)
 
-## Esperienza sul campo
-
-- **Supporto utenti e postazioni:** Windows e macOS, diagnostica hardware e software, backup e ripristino.
-- **Microsoft 365 e posta aziendale:** Exchange Online, licenze, MFA, domini e migrazioni IMAP.
-- **Reti e telefonia:** LAN, Wi-Fi e Teams Phone, con code, orari e instradamento bilingue.
-
 ## Progetti selezionati
 
 ### [Alpina UI](https://github.com/stedbrown/alpina-ui) · Libreria React
