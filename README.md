@@ -5,9 +5,9 @@
 
 # Stefano Vananti
 
-**IT Support & Systems · Biasca, Ticino**
+**AI Systems**
 
-Tecnico informatico dal 2012, certificato Apple. Con UP! informatica mi occupo di assistenza a privati, professionisti e PMI: dalla diagnosi di un PC o Mac alla migrazione della posta aziendale e alla configurazione di centralini Teams Phone.
+Sviluppo applicazioni e integrazioni che usano l’AI per automatizzare attività, dagli assistenti vocali ai flussi di lavoro.
 
 [**Scarica il CV (PDF)**](https://github.com/stedbrown/stedbrown/blob/main/docs/Stefano-Vananti-CV.pdf) · [UP! informatica](https://www.up-informatica.ch/)
 
